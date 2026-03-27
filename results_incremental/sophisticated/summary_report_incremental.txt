@@ -1,0 +1,49 @@
+Aggregated Incremental Performance Report (Strategy: sophisticated)
+Metrics are Mean ± Std of Test F1 Score across 5 seeds.
+================================================================================
+
+--- Phase 1 ---
+  Class 3: 0.757 ± 0.186
+  Class 9: 0.213 ± 0.275
+  MACRO AVG: 0.485 ± 0.141
+
+--- Phase 2 ---
+  Class 3: 0.133 ± 0.163
+  Class 4: 0.906 ± 0.026
+  Class 9: 0.400 ± 0.490
+  MACRO AVG: 0.480 ± 0.186
+
+--- Phase 3 ---
+  Class 3: 0.089 ± 0.109
+  Class 4: 0.830 ± 0.040
+  Class 8: 0.886 ± 0.026
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.451 ± 0.030
+
+--- Phase 4 ---
+  Class 3: 0.197 ± 0.167
+  Class 4: 0.704 ± 0.061
+  Class 7: 0.860 ± 0.023
+  Class 8: 0.331 ± 0.106
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.418 ± 0.030
+
+--- Phase 5 ---
+  Class 3: 0.057 ± 0.114
+  Class 4: 0.328 ± 0.036
+  Class 5: 0.834 ± 0.011
+  Class 7: 0.702 ± 0.041
+  Class 8: 0.280 ± 0.125
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.367 ± 0.031
+
+--- Phase 6 ---
+  Class 3: 0.000 ± 0.000
+  Class 4: 0.263 ± 0.054
+  Class 5: 0.621 ± 0.026
+  Class 6: 0.602 ± 0.019
+  Class 7: 0.503 ± 0.032
+  Class 8: 0.313 ± 0.088
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.329 ± 0.015
+

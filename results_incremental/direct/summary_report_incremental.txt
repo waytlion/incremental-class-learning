@@ -1,0 +1,49 @@
+Aggregated Incremental Performance Report (Strategy: direct)
+Metrics are Mean ± Std of Test F1 Score across 5 seeds.
+================================================================================
+
+--- Phase 1 ---
+  Class 3: 0.741 ± 0.205
+  Class 9: 0.380 ± 0.371
+  MACRO AVG: 0.561 ± 0.231
+
+--- Phase 2 ---
+  Class 3: 0.164 ± 0.225
+  Class 4: 0.924 ± 0.025
+  Class 9: 0.533 ± 0.452
+  MACRO AVG: 0.540 ± 0.212
+
+--- Phase 3 ---
+  Class 3: 0.107 ± 0.132
+  Class 4: 0.843 ± 0.038
+  Class 8: 0.873 ± 0.028
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.456 ± 0.048
+
+--- Phase 4 ---
+  Class 3: 0.114 ± 0.140
+  Class 4: 0.702 ± 0.041
+  Class 7: 0.850 ± 0.030
+  Class 8: 0.164 ± 0.040
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.366 ± 0.030
+
+--- Phase 5 ---
+  Class 3: 0.067 ± 0.133
+  Class 4: 0.238 ± 0.036
+  Class 5: 0.840 ± 0.020
+  Class 7: 0.741 ± 0.036
+  Class 8: 0.103 ± 0.060
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.331 ± 0.034
+
+--- Phase 6 ---
+  Class 3: 0.057 ± 0.114
+  Class 4: 0.244 ± 0.058
+  Class 5: 0.610 ± 0.038
+  Class 6: 0.628 ± 0.019
+  Class 7: 0.475 ± 0.021
+  Class 8: 0.129 ± 0.086
+  Class 9: 0.000 ± 0.000
+  MACRO AVG: 0.306 ± 0.024
+

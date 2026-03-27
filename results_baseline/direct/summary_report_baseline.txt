@@ -1,0 +1,12 @@
+Aggregated Test Performance Report: Baseline (Strategy: direct)
+Metrics calculated across 5 seeds.
+================================================================================
+               Mean Test F1  Std Dev (Test F1)
+3_layers_500       0.331604           0.016201
+3_layers_100       0.323917           0.023532
+2_layers_1000      0.321058           0.036739
+2_layers_500       0.320676           0.034235
+1_layer_500        0.319899           0.040002
+1_layer_1000       0.318192           0.018385
+2_layers_100       0.317417           0.038556
+1_layer_100        0.284238           0.020038

@@ -1,0 +1,93 @@
+Incremental Learning Summary (Seed: 789):
+=============================
+Phase 1 | Classes: [3, 9]                    | Arch: [300]           | F1: 0.3750
+Phase 2 | Classes: [3, 4, 9]                 | Arch: [850]           | F1: 0.3864
+Phase 3 | Classes: [3, 4, 8, 9]              | Arch: [1150]          | F1: 0.5073
+Phase 4 | Classes: [3, 4, 7, 8, 9]           | Arch: [2800]          | F1: 0.4219
+Phase 5 | Classes: [3, 4, 5, 7, 8, 9]        | Arch: [5600]          | F1: 0.3735
+Phase 6 | Classes: [3, 4, 5, 6, 7, 8, 9]     | Arch: [8450]          | F1: 0.3550
+
+
+Detailed Phase Reports:
+=========================
+
+--- Report for Phase 1 (Classes: [3, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.75      0.75      0.75         4
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.60         5
+   macro avg       0.38      0.38      0.38         5
+weighted avg       0.60      0.60      0.60         5
+
+
+--- Report for Phase 2 (Classes: [3, 4, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.25      0.25      0.25         4
+           4       0.91      0.91      0.91        33
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.82        38
+   macro avg       0.39      0.39      0.39        38
+weighted avg       0.82      0.82      0.82        38
+
+
+--- Report for Phase 3 (Classes: [3, 4, 8, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.25      0.25      0.25         4
+           4       0.90      0.85      0.88        33
+           8       0.87      0.94      0.90        35
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.85        73
+   macro avg       0.51      0.51      0.51        73
+weighted avg       0.84      0.85      0.84        73
+
+
+--- Report for Phase 4 (Classes: [3, 4, 7, 8, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.25      0.25      0.25         4
+           4       0.79      0.58      0.67        33
+           7       0.81      0.92      0.86       176
+           8       0.47      0.26      0.33        35
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.77       249
+   macro avg       0.46      0.40      0.42       249
+weighted avg       0.75      0.77      0.75       249
+
+
+--- Report for Phase 5 (Classes: [3, 4, 5, 7, 8, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.00      0.00      0.00         4
+           4       0.44      0.21      0.29        33
+           5       0.83      0.90      0.86       291
+           7       0.74      0.76      0.75       176
+           8       0.43      0.29      0.34        35
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.76       540
+   macro avg       0.41      0.36      0.37       540
+weighted avg       0.74      0.76      0.75       540
+
+
+--- Report for Phase 6 (Classes: [3, 4, 5, 6, 7, 8, 9]) ---
+              precision    recall  f1-score   support
+
+           3       0.00      0.00      0.00         4
+           4       0.41      0.21      0.28        33
+           5       0.66      0.61      0.64       291
+           6       0.62      0.76      0.68       440
+           7       0.60      0.48      0.53       176
+           8       0.56      0.26      0.35        35
+           9       0.00      0.00      0.00         1
+
+    accuracy                           0.62       980
+   macro avg       0.41      0.33      0.35       980
+weighted avg       0.62      0.62      0.61       980
+

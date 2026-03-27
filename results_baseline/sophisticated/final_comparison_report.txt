@@ -1,0 +1,20 @@
+==================== FINAL MODEL COMPARISON REPORT ====================
+Strategy Used: 'sophisticated'
+
+Best Baseline Model (selected by Occam's Razor): 2_layers_500
+
+--- Paired T-Test (on Test F1 Macro) ---
+Comparing Test F1 Macro of '2_layers_500' vs. Final Incremental Model across 5 seeds.
+T-statistic: 5.4558, P-value: 0.0055
+
+--- Per-Class Test F1 Score Comparison (Mean ± Std) ---
+          Baseline Test F1 (Mean ± Std) Incremental Test F1 (Mean ± Std)
+Class                                                                   
+3                         0.057 ± 0.114                    0.000 ± 0.000
+4                         0.297 ± 0.094                    0.263 ± 0.054
+5                         0.639 ± 0.027                    0.621 ± 0.026
+6                         0.664 ± 0.014                    0.602 ± 0.019
+7                         0.572 ± 0.020                    0.503 ± 0.032
+8                         0.448 ± 0.072                    0.313 ± 0.088
+9                         0.000 ± 0.000                    0.000 ± 0.000
+MACRO AVG                 0.383 ± 0.029                    0.329 ± 0.015
