@@ -1,6 +1,6 @@
 # Incremental Class Learning for Imbalanced Multi-Class Wine Quality Prediction
 
-A PyTorch-based experimental project that investigates whether incremental class learning with dynamic network growth can improve macro-averaged F1 performance 
+Investigation of Class Imbalance: Finding that incremental class learning leads to catastrophic forgetting of early-learned minority classes, resulting in worse performance than learning all classes at once. While cross-entropy loss is not robust to class imbalance, test-set performance can be improved by replacing validation loss as the model selection criterion with the macro-F1 score on the validation set.
 
 ## Full Technical Report
 
